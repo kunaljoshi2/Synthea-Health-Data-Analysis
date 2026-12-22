@@ -71,6 +71,24 @@ FROM patients
 GROUP BY race;
 
 
+SELECT ethnicity, COUNT(*)
+FROM patients
+GROUP BY ethnicity;
+-- correct
+
+
+SELECT marital, COUNT(*)
+FROM patients
+GROUP BY marital;
+-- correct
+
+
+SELECT encounterclass, COUNT(*)
+FROM encounters
+GROUP BY encounterclass;
+--correct
+
+
 
 
 
